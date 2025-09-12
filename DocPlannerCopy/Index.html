@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docplanner Recreation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            padding: 20px 0;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #00ccb4;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #ababab;
+            font-weight: 500;
+        }
+        
+        nav a:hover {
+            color: #00ccb4;
+        }
+        
+        /* Lead section */
+        .lead-section {
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .lead-logo {
+            margin-bottom: 30px;
+            color: #00ccb4;
+            font-size: 2.5rem;
+        }
+        
+        .lead-title {
+            color: #00ccb4;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+        
+        .lead-text {
+            display: flex;
+            gap: 30px;
+            margin: 0 auto;
+            max-width: 900px;
+        }
+        
+        .lead-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #747474;
+        }
+        
+        /* Services section */
+        .services-section {
+            display: flex;
+            gap: 30px;
+            padding: 60px 0;
+        }
+        
+        .service-card {
+            border-radius: 10px;
+            padding: 30px;
+            color: white;
+            flex: 1;
+        }
+        
+        .patients-card {
+            background-color: #00ccb4;
+        }
+        
+        .doctors-card {
+            background-color: #3d83df;
+        }
+        
+        .clinics-card {
+            background-color: #1b2734;
+        }
+        
+        .service-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-desc {
+            margin-bottom: 20px;
+        }
+        
+        .service-select {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid white;
+            color: white;
+            padding: 5px 0;
+            margin-top: 20px;
+            width: 100%;
+        }
+        
+        /* Global section */
+        .global-section {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .global-title {
+            color: #00ccb4;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .global-desc {
+            color: #747474;
+            margin-bottom: 50px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 60px;
+        }
+        
+        .stat {
+            padding: 30px;
+            border-radius: 10px;
+            background: #f5f5f5;
+            width: 200px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            color: #00ccb4;
+            font-weight: 700;
+        }
+        
+        .stat-desc {
+            margin-top: 10px;
+            color: #747474;
+        }
+        
+        .offices-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .office-card {
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .office-name {
+            color: #00ccb4;
+            margin-bottom: 15px;
+        }
+        
+        .office-btn {
+            background: #3d83df;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background: #f5f5f5;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-text {
+            color: #ababab;
+            margin-bottom: 20px;
+        }
+        
+        .footer-link {
+            color: #3d83df;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Docplanner</div>
+            <nav>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Departments</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lead section -->
+    <section class="lead-section">
+        <div class="container">
+            <div class="lead-logo">⚕️</div>
+            <h1 class="lead-title">Making the healthcare experience more human</h1>
+            <div class="lead-text">
+                <p>We want patients to find the perfect doctor and book an appointment in the most easy way. The patient journey should be enjoyable, and that's why we are always next to them: to help them find the best possible care. Anytime, anywhere.</p>
+                <p>We also help doctors to better manage their practice and build their online reputation. With our integrated end-to-end solution, doctors are able not only to improve their online presence, but also to devote their time to what really matters: their patients.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="service-card patients-card">
+                <h2 class="service-title">For patients</h2>
+                <p class="service-desc">Find a doctor, book a visit and solve any health-related doubt</p>
+                <select class="service-select">
+                    <option>Choose country</option>
+                    <option>Argentina</option>
+                    <option>Brazil</option>
+                    <option>Chile</option>
+                </select>
+            </div>
+            
+            <div class="service-card doctors-card">
+                <h2 class="service-title">For doctors</h2>
+                <p class="service-desc">Save time managing visits and cut no-shows by half</p>
+                <select class="service-select">
+                    <option>Choose country</option>
+                    <option>Argentina</option>
+                    <option>Brazil</option>
+                    <option>Chile</option>
+                </select>
+            </div>
+            
+            <div class="service-card clinics-card">
+                <h2 class="service-title">For clinics</h2>
+                <p class="service-desc">Deliver an exceptional patient experience in your clinic</p>
+                <select class="service-select">
+                    <option>2 to 20 specialists</option>
+                    <option>Brazil</option>
+                    <option>Czech Republic</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global section -->
+    <section class="global-section">
+        <div class="container">
+            <h2 class="global-title">We are a global company with local culture</h2>
+            <p class="global-desc">We are leaders in 10 countries and have a team of over 2000 dedicated healthcare professionals working to make healthcare more accessible.</p>
+            
+            <div class="stats-container">
+                <div class="stat">
+                    <div class="stat-number">10M+</div>
+                    <div class="stat-desc">Patients</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">30K+</div>
+                    <div class="stat-desc">Doctors</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5M+</div>
+                    <div class="stat-desc">Appointments</div>
+                </div>
+            </div>
+            
+            <div class="offices-container">
+                <div class="office-card">
+                    <h3 class="office-name">Warsaw</h3>
+                    <button class="office-btn">See openings</button>
+                </div>
+                <div class="office-card">
+                    <h3 class="office-name">Barcelona</h3>
+                    <button class="office-btn">See openings</button>
+                </div>
+                <div class="office-card">
+                    <h3 class="office-name">Istanbul</h3>
+                    <button class="office-btn">See openings</button>
+                </div>
+                <div class="office-card">
+                    <h3 class="office-name">Rome</h3>
+                    <button class="office-btn">See openings</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">This is a recreation of the Docplanner website for educational purposes.</p>
+            <p class="footer-text">Original site: <a class="footer-link" href="https://www.docplanner.com/">www.docplanner.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>
